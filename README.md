@@ -10,12 +10,12 @@ One line that sells ice to a penguin — entry for the
 
 ## The line
 
-> Your chicks toboggan down the berg for free. Buy this cube, pave their
+> Your chicks slide down the berg for free. Buy this ice cube, pave their
 > run, and charge two pebbles a ride.
 
-106 characters. No snow joke, no cold joke, no fish joke — the pitch is a
-toboggan-run business: the penguin's chicks already slide down the berg,
-and this cube turns their free ride into two pebbles a ride.
+107 characters. No snow joke, no cold joke, no fish joke — the pitch is a
+slide-run business: the penguin's chicks already slide down the berg,
+and this ice cube turns their free ride into two pebbles a ride.
 
 ## About
 
